@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/pmoscode.dev.ico",
     "slug": "pmoscode",
     "status": "up",
-    "uptime": "92.62%",
+    "uptime": "92.63%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "85.51%",
+    "uptimeYear": "85.78%",
     "time": 947,
-    "timeDay": 1090,
-    "timeWeek": 875,
-    "timeMonth": 964,
+    "timeDay": 778,
+    "timeWeek": 825,
+    "timeMonth": 950,
     "timeYear": 990,
     "dailyMinutesDown": {
       "2026-02-02": 613,
@@ -68,7 +68,6 @@
       "2025-12-15": 1440,
       "2025-12-14": 1440,
       "2025-12-13": 1440,
-      "2025-12-12": 1440,
       "2026-04-30": 39,
       "2026-08-17": 33
     }
@@ -79,11 +78,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/draw.pmsys.zone.ico",
     "slug": "pmsys-zone",
     "status": "down",
-    "uptime": "56.67%",
+    "uptime": "56.72%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "85.52%",
+    "uptimeYear": "85.79%",
     "time": 781,
     "timeDay": 0,
     "timeWeek": 0,
@@ -141,8 +140,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2025-12-13": 1440,
-      "2025-12-12": 1440
+      "2025-12-13": 1440
     }
   },
   {
@@ -151,15 +149,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/caros-lernstuebchen.eu.ico",
     "slug": "caros-lernstuebchen",
     "status": "up",
-    "uptime": "45.75%",
+    "uptime": "45.81%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 734,
-    "timeDay": 654,
-    "timeWeek": 608,
-    "timeMonth": 689,
+    "timeDay": 455,
+    "timeWeek": 590,
+    "timeMonth": 672,
     "timeYear": 720,
     "dailyMinutesDown": {}
   }
